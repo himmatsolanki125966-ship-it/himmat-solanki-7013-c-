@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Prog_1/Prog_1.csproj" />
+  <Project Path="Prog_2/Prog_2.csproj" />
+  <Project Path="Prog_3/Prog_3.csproj" />
+  <Project Path="Prog_4/Prog_4.csproj" />
+</Solution>

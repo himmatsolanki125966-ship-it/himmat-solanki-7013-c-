@@ -1,0 +1,20 @@
+<Solution>
+  <Project Path="Array_1/Array_1.csproj" Id="39345c85-9c46-4015-b708-81e326723b83" />
+  <Project Path="Method_Overloading/Method_Overloading.csproj" Id="93b6822a-6fed-423f-bbf8-20a37aa9e28f" />
+  <Project Path="Prog_10/Prog_10.csproj" Id="b6c37c34-5c05-4eb7-963e-9d350e2822a7" />
+  <Project Path="Prog_11/Prog_11.csproj" Id="77eadb19-0b7f-4f04-8973-10396b6a759e" />
+  <Project Path="Prog_12/Prog_12.csproj" Id="70eb4292-8b64-4952-9f5c-d283723221ed" />
+  <Project Path="Prog_13/Prog_13.csproj" Id="2ac9c33a-54e3-4e7c-89de-2a37489f096d" />
+  <Project Path="Prog_14/Prog_14.csproj" Id="5b1f82c0-e41b-4964-a7d5-e9fa5b1f19bd" />
+  <Project Path="Prog_15/Prog_15.csproj" Id="62e01d1a-7abb-4815-97ea-d90da6366543" />
+  <Project Path="Prog_16/Prog_16.csproj" Id="ed14b798-3b9e-4450-a293-abc2b76fa590" />
+  <Project Path="Prog_18/Prog_18.csproj" Id="e9d9cf78-6962-4ac2-802d-1d336bc65bc4" />
+  <Project Path="Prog_19/Prog_19.csproj" Id="0667233f-151a-41db-a8b8-6c9d8f534c28" />
+  <Project Path="Prog_3/Prog_3.csproj" Id="d118fb61-ea3a-40ae-ad0d-9a5435fdf863" />
+  <Project Path="Prog_4/Prog_4.csproj" Id="d4628a71-b5f0-486e-aab6-31e6ec246431" />
+  <Project Path="Prog_5/Prog_5.csproj" Id="66e7c67e-0739-44c3-9d89-9a39eb886514" />
+  <Project Path="Prog_6/Prog_6.csproj" Id="59f824de-6487-4a77-becc-fc1ea7c72270" />
+  <Project Path="Prog_7/Prog_7.csproj" Id="c3caba7d-08a5-4875-960a-a2ca63e07e0b" />
+  <Project Path="Prog_8/Prog_8.csproj" Id="691670f2-c608-46cf-97c6-0465990e3d52" />
+  <Project Path="Prog_9/Prog_9.csproj" Id="aae39908-bdfd-4093-8e65-8450119ae605" />
+</Solution>
